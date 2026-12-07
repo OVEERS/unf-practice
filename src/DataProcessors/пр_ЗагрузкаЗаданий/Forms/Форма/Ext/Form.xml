@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
+		<ChildItems>
+			<Button name="ВыбратьФайл" id="68">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.ВыбратьФайл</CommandName>
+				<ExtendedTooltip name="ВыбратьФайлРасширеннаяПодсказка" id="69"/>
+			</Button>
+			<Button name="ФормаПрочитать" id="72">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Прочитать</CommandName>
+				<ExtendedTooltip name="ФормаПрочитатьРасширеннаяПодсказка" id="73"/>
+			</Button>
+			<Button name="ФормаЗагрузить" id="70">
+				<Type>CommandBarButton</Type>
+				<CommandName>Form.Command.Загрузить</CommandName>
+				<ExtendedTooltip name="ФормаЗагрузитьРасширеннаяПодсказка" id="71"/>
+			</Button>
+		</ChildItems>
+	</AutoCommandBar>
+	<ChildItems>
+		<InputField name="ИмяФайла" id="4">
+			<DataPath>Объект.ИмяФайла</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="ИмяФайлаКонтекстноеМеню" id="5"/>
+			<ExtendedTooltip name="ИмяФайлаРасширеннаяПодсказка" id="6"/>
+		</InputField>
+		<InputField name="АдресФайла" id="1">
+			<DataPath>Объект.АдресФайла</DataPath>
+			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+			<ContextMenu name="АдресФайлаКонтекстноеМеню" id="2"/>
+			<ExtendedTooltip name="АдресФайлаРасширеннаяПодсказка" id="3"/>
+		</InputField>
+		<CheckBoxField name="ЕстьНеНайденныеСотрудники" id="7">
+			<DataPath>Объект.ЕстьНеНайденныеСотрудники</DataPath>
+			<CheckBoxType>Auto</CheckBoxType>
+			<ContextMenu name="ЕстьНеНайденныеСотрудникиКонтекстноеМеню" id="8"/>
+			<ExtendedTooltip name="ЕстьНеНайденныеСотрудникиРасширеннаяПодсказка" id="9"/>
+		</CheckBoxField>
+		<Table name="Таблица" id="10">
+			<AutoInsertNewRow>true</AutoInsertNewRow>
+			<EnableStartDrag>true</EnableStartDrag>
+			<EnableDrag>true</EnableDrag>
+			<DataPath>Объект.Таблица</DataPath>
+			<RowFilter xsi:nil="true"/>
+			<ContextMenu name="ТаблицаКонтекстноеМеню" id="11"/>
+			<AutoCommandBar name="ТаблицаКоманднаяПанель" id="12"/>
+			<ExtendedTooltip name="ТаблицаРасширеннаяПодсказка" id="13"/>
+			<SearchStringAddition name="ТаблицаСтрокаПоиска" id="14">
+				<AdditionSource>
+					<Item>Таблица</Item>
+					<Type>SearchStringRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаСтрокаПоискаКонтекстноеМеню" id="15"/>
+				<ExtendedTooltip name="ТаблицаСтрокаПоискаРасширеннаяПодсказка" id="16"/>
+			</SearchStringAddition>
+			<ViewStatusAddition name="ТаблицаСостояниеПросмотра" id="17">
+				<AdditionSource>
+					<Item>Таблица</Item>
+					<Type>ViewStatusRepresentation</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаСостояниеПросмотраКонтекстноеМеню" id="18"/>
+				<ExtendedTooltip name="ТаблицаСостояниеПросмотраРасширеннаяПодсказка" id="19"/>
+			</ViewStatusAddition>
+			<SearchControlAddition name="ТаблицаУправлениеПоиском" id="20">
+				<AdditionSource>
+					<Item>Таблица</Item>
+					<Type>SearchControl</Type>
+				</AdditionSource>
+				<ContextMenu name="ТаблицаУправлениеПоискомКонтекстноеМеню" id="21"/>
+				<ExtendedTooltip name="ТаблицаУправлениеПоискомРасширеннаяПодсказка" id="22"/>
+			</SearchControlAddition>
+			<ChildItems>
+				<LabelField name="ТаблицаНомерСтроки" id="23">
+					<DataPath>Объект.Таблица.LineNumber</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ContextMenu name="ТаблицаНомерСтрокиКонтекстноеМеню" id="24"/>
+					<ExtendedTooltip name="ТаблицаНомерСтрокиРасширеннаяПодсказка" id="25"/>
+				</LabelField>
+				<InputField name="ТаблицаНомер" id="26">
+					<DataPath>Объект.Таблица.Номер</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаНомерКонтекстноеМеню" id="27"/>
+					<ExtendedTooltip name="ТаблицаНомерРасширеннаяПодсказка" id="28"/>
+				</InputField>
+				<InputField name="ТаблицаНазвание" id="29">
+					<DataPath>Объект.Таблица.Название</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаНазваниеКонтекстноеМеню" id="30"/>
+					<ExtendedTooltip name="ТаблицаНазваниеРасширеннаяПодсказка" id="31"/>
+				</InputField>
+				<InputField name="ТаблицаТекстЗадачи" id="32">
+					<DataPath>Объект.Таблица.ТекстЗадачи</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаТекстЗадачиКонтекстноеМеню" id="33"/>
+					<ExtendedTooltip name="ТаблицаТекстЗадачиРасширеннаяПодсказка" id="34"/>
+				</InputField>
+				<InputField name="ТаблицаИсполнитель" id="35">
+					<DataPath>Объект.Таблица.Исполнитель</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаИсполнительКонтекстноеМеню" id="36"/>
+					<ExtendedTooltip name="ТаблицаИсполнительРасширеннаяПодсказка" id="37"/>
+				</InputField>
+				<InputField name="ТаблицаСотрудник" id="38">
+					<DataPath>Объект.Таблица.Сотрудник</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаСотрудникКонтекстноеМеню" id="39"/>
+					<ExtendedTooltip name="ТаблицаСотрудникРасширеннаяПодсказка" id="40"/>
+				</InputField>
+				<CheckBoxField name="ТаблицаСотрудникНайден" id="41">
+					<DataPath>Объект.Таблица.СотрудникНайден</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<CheckBoxType>Auto</CheckBoxType>
+					<ContextMenu name="ТаблицаСотрудникНайденКонтекстноеМеню" id="42"/>
+					<ExtendedTooltip name="ТаблицаСотрудникНайденРасширеннаяПодсказка" id="43"/>
+				</CheckBoxField>
+				<InputField name="ТаблицаСостояние" id="44">
+					<DataPath>Объект.Таблица.Состояние</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаСостояниеКонтекстноеМеню" id="45"/>
+					<ExtendedTooltip name="ТаблицаСостояниеРасширеннаяПодсказка" id="46"/>
+				</InputField>
+				<InputField name="ТаблицаПланЧасов" id="47">
+					<DataPath>Объект.Таблица.ПланЧасов</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаПланЧасовКонтекстноеМеню" id="48"/>
+					<ExtendedTooltip name="ТаблицаПланЧасовРасширеннаяПодсказка" id="49"/>
+				</InputField>
+				<InputField name="ТаблицаФактЧасов" id="50">
+					<DataPath>Объект.Таблица.ФактЧасов</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаФактЧасовКонтекстноеМеню" id="51"/>
+					<ExtendedTooltip name="ТаблицаФактЧасовРасширеннаяПодсказка" id="52"/>
+				</InputField>
+				<InputField name="ТаблицаНачало" id="53">
+					<DataPath>Объект.Таблица.Начало</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаНачалоКонтекстноеМеню" id="54"/>
+					<ExtendedTooltip name="ТаблицаНачалоРасширеннаяПодсказка" id="55"/>
+				</InputField>
+				<InputField name="ТаблицаОкончание" id="56">
+					<DataPath>Объект.Таблица.Окончание</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаОкончаниеКонтекстноеМеню" id="57"/>
+					<ExtendedTooltip name="ТаблицаОкончаниеРасширеннаяПодсказка" id="58"/>
+				</InputField>
+				<InputField name="ТаблицаПроект" id="59">
+					<DataPath>Объект.Таблица.Проект</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаПроектКонтекстноеМеню" id="60"/>
+					<ExtendedTooltip name="ТаблицаПроектРасширеннаяПодсказка" id="61"/>
+				</InputField>
+				<InputField name="ТаблицаGitLabID" id="62">
+					<DataPath>Объект.Таблица.GitLabID</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаGitLabIDКонтекстноеМеню" id="63"/>
+					<ExtendedTooltip name="ТаблицаGitLabIDРасширеннаяПодсказка" id="64"/>
+				</InputField>
+				<InputField name="ТаблицаПримечание" id="65">
+					<DataPath>Объект.Таблица.Примечание</DataPath>
+					<EditMode>EnterOnInput</EditMode>
+					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
+					<ContextMenu name="ТаблицаПримечаниеКонтекстноеМеню" id="66"/>
+					<ExtendedTooltip name="ТаблицаПримечаниеРасширеннаяПодсказка" id="67"/>
+				</InputField>
+			</ChildItems>
+		</Table>
+	</ChildItems>
+	<Attributes>
+		<Attribute name="Объект" id="1">
+			<Type>
+				<v8:Type>cfg:DataProcessorObject.пр_ЗагрузкаЗаданий</v8:Type>
+			</Type>
+			<MainAttribute>true</MainAttribute>
+		</Attribute>
+	</Attributes>
+	<Commands>
+		<Command name="ВыбратьФайл" id="1">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать файл</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Выбрать файл</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+		<Command name="Прочитать" id="2">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочитать</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Прочитать</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+		<Command name="Загрузить" id="3">
+			<Title>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить</v8:content>
+				</v8:item>
+			</Title>
+			<ToolTip>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Загрузить</v8:content>
+				</v8:item>
+			</ToolTip>
+		</Command>
+	</Commands>
+</Form>

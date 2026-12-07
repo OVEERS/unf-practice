@@ -1,11 +1,32 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
-		<Metadata name="Catalog.ПР_ТЕСТ1" id="bf5be4d7-9e2c-4ad9-b206-09afa19fd0c0" configVersion="a11ff208131c43edf1263685bb14e4d1bba491ac">
-			<Metadata name="Catalog.ПР_ТЕСТ1.Attribute.фывфыв" id="d1bcaa64-9afe-4851-9e34-d7bccb46d1fe"/>
+		<Metadata name="Catalog.Сотрудники" id="5fa2443b-6d90-4983-ad8f-e7663a245f8f" configVersion="a788b931bed5d199f1b11d221cf25a3c778abf54"/>
+		<Metadata name="Catalog.ТестовыйСправочник" id="0ff7f802-7104-43ca-8c3c-dde0114f19be" configVersion="d81fd5436368feaf09d01be6d1d204153d0f1e28"/>
+		<Metadata name="Configuration.ПР_Расширение" id="4817d892-9609-459a-bd10-c7ba4a0e26fe" configVersion="e02ec17200ce7d0f6f02cfa177b5b2787ed4af09"/>
+		<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий" id="88d731e3-c09a-426d-85f7-99b45a55c03c" configVersion="730d7e082c8ad73fb1b98b376c27a63384b7d4a2">
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.Проект" id="40f7958c-6ab4-4959-abee-f7ea019b682a"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.ФактЧасов" id="42f29d4f-4f14-45d5-841f-07a0798d770d"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.Исполнитель" id="4a218144-0e59-43a2-a54f-868af2d4628e"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.GitLabID" id="6c534153-372e-4a68-95d3-d01ae8046b73"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.Attribute.ЕстьНеНайденныеСотрудники" id="855600c9-133c-4d9d-b002-1bfbc4c95e62"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.Название" id="98d52627-34c1-4941-99c5-24373a734d7d"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.Состояние" id="99e27f02-9ad8-49f4-8ec6-3f118b946772"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.Attribute.АдресФайла" id="a18bdfbf-f45c-4008-86ee-18499bcd702c"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.СотрудникНайден" id="b4277bd4-d632-4af0-bdd9-4cecf3b6d8c2"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица" id="c2c9b830-472f-4fbd-9285-ca8fcf1282a8"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.Примечание" id="c483a90c-ecb9-40eb-8837-188a876e7bd2"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.Сотрудник" id="c60f097c-26dd-40f9-98f3-7be31c108404"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.Окончание" id="d038c3c3-aafd-42af-bab4-66e85cc0aab5"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.Номер" id="dad357d5-53d7-440a-b924-b752a3f06c1b"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.Начало" id="e4620c28-2f59-4a4f-a63a-05b6e5fa7cb6"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.ПланЧасов" id="f5b0e4b6-806c-4f68-a703-ed0e497830c3"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.Attribute.ИмяФайла" id="fcca479c-ac3d-4e28-bfce-159aacb8d5c0"/>
+			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.ТекстЗадачи" id="ff659c0e-0ffa-4031-87d2-8e24d3911723"/>
 		</Metadata>
-		<Metadata name="Configuration.ПР_Расширение" id="47b131b8-52b3-4e98-8349-5bcff334c262" configVersion="badc1143a117fae7eeebc916295cf889a8259252"/>
-		<Metadata name="Language.Русский" id="9a27abe6-ddc3-4917-843c-a3299b5f408d" configVersion="209c15b42d49f9e0d6281d505e0cb34ff49b3603"/>
-		<Metadata name="Role.пр_ОсновнаяРоль" id="8c41330e-b3a4-4497-a39a-fca38737b6c1" configVersion="f236d5db1c492d56576434a8e9529257d870b7e8"/>
+		<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.Form.Форма" id="9e5d8676-a1f6-4b5d-a4c3-f2fecd99d368" configVersion="1860e510650bb94e94ff6413022b0bff73bfebfc"/>
+		<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.Form.Форма.Form" id="9e5d8676-a1f6-4b5d-a4c3-f2fecd99d368.0" configVersion="0fcd3b6d8ba6d85bc1d4f4dae80651b8174d616f"/>
+		<Metadata name="Language.Русский" id="c7c76cf0-5b99-477a-aeb5-caa5254e0455" configVersion="5e41448b468a25f43787ba13e6e909c2f8b3fac1"/>
+		<Metadata name="Role.пр_ОсновнаяРоль" id="4a5aa467-7045-43e5-8e4a-29ced8a40d9a" configVersion="d78b60373371dd869f0bec0efd60055d9c7a676b"/>
 	</ConfigVersions>
 </ConfigDumpInfo>

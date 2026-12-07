@@ -2,7 +2,7 @@
 chcp 65001 >nul
 
 rem
-set V8="C:\Program Files (x86)\1cv8\8.3.27.1786\bin\1cv8.exe"
+set V8="D:\Windows\Program Files (x86)\1С\8.3.27.1786\bin\1cv8.exe"
 set BASE=D:\Windows\1C\GitHub1C
 set IBUSER=Абдулов (директор)
 set IBPWD=
