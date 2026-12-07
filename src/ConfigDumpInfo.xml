@@ -2,7 +2,7 @@
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
 		<Metadata name="Catalog.Сотрудники" id="5fa2443b-6d90-4983-ad8f-e7663a245f8f" configVersion="a788b931bed5d199f1b11d221cf25a3c778abf54"/>
-		<Metadata name="Catalog.ТестовыйСправочник" id="0ff7f802-7104-43ca-8c3c-dde0114f19be" configVersion="d81fd5436368feaf09d01be6d1d204153d0f1e28"/>
+		<Metadata name="Catalog.ТестовыйСправочник1" id="0ff7f802-7104-43ca-8c3c-dde0114f19be" configVersion="a9b90e678f29fafe82c39cd714f576c3da7470e9"/>
 		<Metadata name="Configuration.ПР_Расширение" id="4817d892-9609-459a-bd10-c7ba4a0e26fe" configVersion="e02ec17200ce7d0f6f02cfa177b5b2787ed4af09"/>
 		<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий" id="88d731e3-c09a-426d-85f7-99b45a55c03c" configVersion="730d7e082c8ad73fb1b98b376c27a63384b7d4a2">
 			<Metadata name="DataProcessor.пр_ЗагрузкаЗаданий.TabularSection.Таблица.Attribute.Проект" id="40f7958c-6ab4-4959-abee-f7ea019b682a"/>
