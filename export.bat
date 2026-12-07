@@ -3,10 +3,10 @@ chcp 65001 >nul
 
 rem
 set V8="C:\Program Files (x86)\1cv8\8.3.27.1786\bin\1cv8.exe"
-set BASE=D:\GitLub1C
+set BASE=D:\Windows\1C\GitHub1C
 set IBUSER=Абдулов (директор)
 set IBPWD=
-set REPO=D:\GitLabPR
+set REPO=D:\Windows\1C\GitHubPR
 set REPOUSER=admin
 set REPOPWD=123
 set EXT=ПР_Расширение
